@@ -1,0 +1,169 @@
+:root {
+  color-scheme: light;
+  --ink: #26372f;
+  --muted: #53645a;
+  --accent: #40644e;
+  --line: #dce3d8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #f3f2eb4d;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+main {
+  max-width: 1020px;
+  margin: 56px auto;
+  padding: 64px 76px;
+  background: #fffef9;
+  box-shadow: 0 16px 60px #26372f08;
+}
+
+header {
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 44px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(36px, 7vw, 64px);
+  line-height: 1.15;
+  font-weight: 400;
+  letter-spacing: -.035em;
+}
+
+h2 {
+  margin: 0 0 24px;
+  font-size: clamp(25px, 4vw, 32px);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+h3 {
+  margin: 28px 0 14px;
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+}
+
+p {
+  margin: 0 0 20px;
+}
+
+section+section {
+  border-top: 1px solid var(--line);
+  padding-top: 40px;
+  margin-top: 40px;
+}
+
+ul {
+  margin: 0 0 26px;
+  padding-left: 25px;
+}
+
+li {
+  padding-left: 7px;
+  margin: 8px 0;
+}
+
+li::marker {
+  color: var(--accent);
+}
+
+.img-wrap {
+  text-align: center;
+}
+
+.teacher {
+  color: var(--muted);
+  font-style: italic;
+  margin-bottom: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+th,
+td {
+  padding: 16px 20px;
+  vertical-align: top;
+}
+
+thead {
+  background: var(--accent);
+  color: #fffef9;
+}
+
+th {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+tbody tr+tr {
+  border-top: 1px solid var(--line);
+}
+
+tbody tr:nth-child(even) {
+  background: #f4f6ef;
+}
+
+tbody th {
+  width: 34%;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 400;
+}
+
+@media (max-width: 680px) {
+  body {
+    font-size: 17px;
+  }
+
+  main {
+    margin: 16px;
+    padding: 32px 22px;
+  }
+
+  header {
+    padding-bottom: 26px;
+    margin-bottom: 30px;
+  }
+
+  section+section {
+    padding-top: 30px;
+    margin-top: 30px;
+  }
+
+  th,
+  td {
+    padding: 12px;
+  }
+
+  table {
+    min-width: 470px;
+  }
+}
